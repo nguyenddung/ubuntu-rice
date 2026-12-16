@@ -1,0 +1,3 @@
+CaskaydiaCoveNerd
+inter
+JetBrainsMonoNerd

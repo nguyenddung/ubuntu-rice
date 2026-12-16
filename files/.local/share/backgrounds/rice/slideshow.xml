@@ -1,0 +1,19 @@
+<background>
+  <starttime><year>2026</year><month>1</month><day>1</day><hour>0</hour><minute>0</minute><second>0</second></starttime>
+  <static><duration>1795.0</duration><file>@HOME@/.local/share/backgrounds/rice/dark-waves.jpg</file></static>
+  <transition><duration>5.0</duration><from>@HOME@/.local/share/backgrounds/rice/dark-waves.jpg</from><to>@HOME@/.local/share/backgrounds/rice/galaxy-waves.jpg</to></transition>
+  <static><duration>1795.0</duration><file>@HOME@/.local/share/backgrounds/rice/galaxy-waves.jpg</file></static>
+  <transition><duration>5.0</duration><from>@HOME@/.local/share/backgrounds/rice/galaxy-waves.jpg</from><to>@HOME@/.local/share/backgrounds/rice/purpled-night.jpg</to></transition>
+  <static><duration>1795.0</duration><file>@HOME@/.local/share/backgrounds/rice/purpled-night.jpg</file></static>
+  <transition><duration>5.0</duration><from>@HOME@/.local/share/backgrounds/rice/purpled-night.jpg</from><to>@HOME@/.local/share/backgrounds/rice/purple-horizon.jpg</to></transition>
+  <static><duration>1795.0</duration><file>@HOME@/.local/share/backgrounds/rice/purple-horizon.jpg</file></static>
+  <transition><duration>5.0</duration><from>@HOME@/.local/share/backgrounds/rice/purple-horizon.jpg</from><to>@HOME@/.local/share/backgrounds/rice/sunset.jpg</to></transition>
+  <static><duration>1795.0</duration><file>@HOME@/.local/share/backgrounds/rice/sunset.jpg</file></static>
+  <transition><duration>5.0</duration><from>@HOME@/.local/share/backgrounds/rice/sunset.jpg</from><to>@HOME@/.local/share/backgrounds/rice/night-forest-path.png</to></transition>
+  <static><duration>1795.0</duration><file>@HOME@/.local/share/backgrounds/rice/night-forest-path.png</file></static>
+  <transition><duration>5.0</duration><from>@HOME@/.local/share/backgrounds/rice/night-forest-path.png</from><to>@HOME@/.local/share/backgrounds/rice/pixel-galaxy.png</to></transition>
+  <static><duration>1795.0</duration><file>@HOME@/.local/share/backgrounds/rice/pixel-galaxy.png</file></static>
+  <transition><duration>5.0</duration><from>@HOME@/.local/share/backgrounds/rice/pixel-galaxy.png</from><to>@HOME@/.local/share/backgrounds/rice/trippy-purple.png</to></transition>
+  <static><duration>1795.0</duration><file>@HOME@/.local/share/backgrounds/rice/trippy-purple.png</file></static>
+  <transition><duration>5.0</duration><from>@HOME@/.local/share/backgrounds/rice/trippy-purple.png</from><to>@HOME@/.local/share/backgrounds/rice/dark-waves.jpg</to></transition>
+</background>

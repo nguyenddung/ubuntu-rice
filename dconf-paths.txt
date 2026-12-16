@@ -1,0 +1,11 @@
+shell-extensions /org/gnome/shell/extensions/
+shell-keybindings /org/gnome/shell/keybindings/
+desktop-interface /org/gnome/desktop/interface/
+desktop-wm /org/gnome/desktop/wm/
+input-sources /org/gnome/desktop/input-sources/
+background /org/gnome/desktop/background/
+screensaver /org/gnome/desktop/screensaver/
+peripherals /org/gnome/desktop/peripherals/
+mutter /org/gnome/mutter/
+media-keys /org/gnome/settings-daemon/plugins/media-keys/
+ibus /desktop/ibus/

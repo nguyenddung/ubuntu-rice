@@ -1,0 +1,16 @@
+# uuid  version  url   (extension cài ở ~/.local/share/gnome-shell/extensions)
+blur-my-shell@aunetx 77 https://github.com/aunetx/blur-my-shell
+burn-my-windows@schneegans.github.com 49 https://github.com/Schneegans/Burn-My-Windows
+clipboard-indicator@tudmotu.com 71 https://github.com/Tudmotu/gnome-shell-extension-clipboard-indicator
+clockfmt@hieubui2409.github.io 1 -
+compiz-alike-magic-lamp-effect@hermes83.github.com 25 https://github.com/hermes83/compiz-alike-magic-lamp-effect
+compiz-windows-effect@hermes83.github.com 29 https://github.com/hermes83/compiz-windows-effect
+custom-hot-corners-extended@G-dH.github.com 50 https://github.com/G-dH/custom-hot-corners
+ddterm@amezin.github.com 72 https://github.com/ddterm/gnome-shell-extension-ddterm
+desktop-cube@schneegans.github.com 35 https://github.com/Schneegans/Desktop-Cube
+hidetopbar@mathieu.bidon.ca 127 https://gitlab.gnome.org/tuxor1337/hidetopbar
+mediacontrols@cliffniff.github.com 47 https://github.com/cliffniff/media-controls
+openbar@neuromorph 49 https://github.com/neuromorph/openbar
+rounded-window-corners@fxgn 13 https://github.com/flexagoon/rounded-window-corners
+user-theme@gnome-shell-extensions.gcampax.github.com 60 https://gitlab.gnome.org/GNOME/gnome-shell-extensions
+Vitals@CoreCoding.com 86 https://github.com/corecoding/Vitals
