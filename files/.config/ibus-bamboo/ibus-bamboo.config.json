@@ -1,0 +1,8 @@
+{
+  "InputMethod": "Telex",
+  "DefaultInputMode": 1,
+  "InputModeMapping": {
+    "google-chrome": 1,
+    "teams-for-linux": 1
+  }
+}

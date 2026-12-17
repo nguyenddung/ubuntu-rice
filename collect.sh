@@ -38,6 +38,7 @@ while read -r p; do [ -n "$p" ] && [ "${p:0:1}" != "#" ] && copy "$p"; done <<'E
 # định dạng giờ, bộ gõ
 .config/environment.d/50-rice-time.conf
 .config/ibus-bamboo/ibus-bamboo.macro.text
+.config/ibus-bamboo/ibus-bamboo.config.json
 # hiệu ứng cửa sổ Burn My Windows
 .config/burn-my-windows/profiles
 # widget desktop (Desktop Widgets/azclock): script lấy số liệu cho từng ô
