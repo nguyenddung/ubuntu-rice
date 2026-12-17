@@ -27,6 +27,8 @@ Sau `restore.sh` cần **đăng xuất rồi đăng nhập lại**.
 
 - **Hiệu ứng cửa sổ** (Burn My Windows): TV Glitch màu xanh điện. Mở 510 ms, độ nhiễu 4; đóng 800 ms, độ nhiễu 6. Hai profile `0-tv-glitch-mo.conf` / `0-tv-glitch-dong.conf` (tên bắt đầu bằng `0-` để được ưu tiên hơn `rice-aura-glow.conf`). Thunderbird bản snap chạy Wayland không có hiệu ứng đóng, đó là giới hạn của app.
 - **VS Code, Claude chạy X11** (`--ozone-platform=x11` trong launcher) để ibus-bamboo gõ tiếng Việt ổn định. Teams (snap) dùng launcher gốc: từ bản 2.35.1 snap tự chạy X11; ép thêm `--ozone-platform=wayland` sẽ làm cửa sổ không mở lại hay thu nhỏ được.
+- **Widget desktop** (extension Desktop Widgets / azclock): 3 ô Catppuccin đặc ở góc trái màn hình chính: pin Bluetooth, CPU/RAM/nhiệt độ, đồng hồ thứ ngày tiếng Việt. Số liệu lấy từ `~/.local/bin/rice-bt-battery`, `rice-sysinfo`, `rice-date`. Kéo thả để đổi chỗ (tắt tạm Desktop Icons nếu kéo không được). Gỡ: `gnome-extensions uninstall azclock@azclock.gitlab.com && dconf reset -f /org/gnome/shell/extensions/azclock/`.
+- **Pin Bluetooth trên thanh trên** (extension Bluetooth Battery Meter).
 - **Giờ kiểu châu Âu**: `LC_TIME=en_DK.UTF-8` trong `environment.d`.
 - `enable-animations` được bật lại khi restore (hiệu ứng cửa sổ cần nó).
 

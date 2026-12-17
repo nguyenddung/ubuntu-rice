@@ -20,6 +20,7 @@ find . -type f | while read -r f; do
   if [ -e "$dst" ]; then mkdir -p "$B/$(dirname "$rel")"; cp -a "$dst" "$B/$rel"; fi
   mkdir -p "$(dirname "$dst")"
   if grep -Iq . "$f" 2>/dev/null; then sed "s#@HOME@#$HOME#g" "$f" > "$dst"; else cp -a "$f" "$dst"; fi
+  [ -x "$f" ] && chmod +x "$dst"
 done
 cd "$R"
 

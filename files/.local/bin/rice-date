@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+# Widget desktop: thứ và ngày tiếng Việt. Dùng: rice-date thu | rice-date ngay
+exec 2>/dev/null
+d=("Chủ nhật" "Thứ hai" "Thứ ba" "Thứ tư" "Thứ năm" "Thứ sáu" "Thứ bảy")
+case "$1" in
+  thu) echo "<span foreground=\"#a6adc8\" weight=\"bold\">${d[$(date +%w)]}</span>";;
+  *)   echo "<span foreground=\"#a6adc8\">$(date +%-d) tháng $(date +%-m), $(date +%Y)</span>";;
+esac

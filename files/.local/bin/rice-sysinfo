@@ -1,0 +1,19 @@
+#!/usr/bin/env bash
+# Widget desktop: CPU, RAM, nhiệt độ CPU (Pango markup, Catppuccin Mocha)
+exec 2>/dev/null
+bar() { local p=$1 f i s=""; [ "$p" -gt 100 ] && p=100; f=$(( (p * 10 + 50) / 100 )); for i in 1 2 3 4 5 6 7 8 9 10; do [ "$i" -le "$f" ] && s+="▰" || s+="▱"; done; printf '%s' "$s"; }
+st="${XDG_RUNTIME_DIR:-/tmp}/rice-cpu.stat"
+read -r _ u n s i w q sq st2 _ < /proc/stat
+tot=$((u+n+s+i+w+q+sq+st2)); idle=$((i+w))
+read -r ptot pidle < "$st" 2>/dev/null || { ptot=0; pidle=0; }
+echo "$tot $idle" > "$st"
+dt=$((tot-ptot)); cpu=0; [ "$dt" -gt 0 ] && cpu=$(( (100 * (dt - (idle-pidle))) / dt ))
+read -r used total < <(free -m | awk '/^Mem/{print $3, $2}')
+ramp=$(( 100 * used / total ))
+ram="$(awk -v u="$used" -v t="$total" 'BEGIN{printf "%.1f/%.0fG", u/1024, t/1024}')"
+z=""; for d in /sys/class/thermal/thermal_zone*; do [ "$(cat "$d/type")" = x86_pkg_temp ] && z="$d" && break; done
+t=$(( $(cat "${z:-/sys/class/thermal/thermal_zone0}/temp") / 1000 ))
+echo '<span foreground="#a6adc8" weight="bold">Hệ thống</span>'
+printf 'CPU   <b>%9s</b>\n<span foreground="#89b4fa">%s</span>\n' "$cpu%" "$(bar "$cpu")"
+printf 'RAM   <b>%9s</b>\n<span foreground="#fab387">%s</span>\n' "$ram" "$(bar "$ramp")"
+printf 'Nhiệt <b>%10s</b>\n<span foreground="#f38ba8">%s</span>\n' "$t°C" "$(bar "$t")"

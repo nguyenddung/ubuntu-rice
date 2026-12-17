@@ -40,6 +40,10 @@ while read -r p; do [ -n "$p" ] && [ "${p:0:1}" != "#" ] && copy "$p"; done <<'E
 .config/ibus-bamboo/ibus-bamboo.macro.text
 # hiệu ứng cửa sổ Burn My Windows
 .config/burn-my-windows/profiles
+# widget desktop (Desktop Widgets/azclock): script lấy số liệu cho từng ô
+.local/bin/rice-bt-battery
+.local/bin/rice-sysinfo
+.local/bin/rice-date
 # launcher đã chỉnh (VS Code/Claude chạy X11 cho ibus-bamboo)
 .local/share/applications/com.microsoft.VSCode.desktop
 .local/share/applications/com.anthropic.Claude.desktop

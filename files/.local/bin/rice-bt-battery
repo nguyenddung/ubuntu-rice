@@ -1,0 +1,22 @@
+#!/usr/bin/env bash
+# Widget desktop: pin các thiết bị Bluetooth đang kết nối (Pango markup, Catppuccin Mocha)
+exec 2>/dev/null
+bar() { local p=$1 f i s=""; f=$(( (p * 10 + 50) / 100 )); for i in 1 2 3 4 5 6 7 8 9 10; do [ "$i" -le "$f" ] && s+="▰" || s+="▱"; done; printf '%s' "$s"; }
+esc() { sed -e 's/&/\&amp;/g' -e 's/</\&lt;/g' -e 's/>/\&gt;/g'; }
+echo '<span foreground="#a6adc8" weight="bold">Bluetooth</span>'
+mapfile -t macs < <(timeout 3 bluetoothctl devices Connected | awk '$1=="Device"{print $2}')
+if [ ${#macs[@]} -eq 0 ]; then echo '<span foreground="#a6adc8">Không có thiết bị</span>'; exit 0; fi
+for m in "${macs[@]}"; do
+  info="$(timeout 3 bluetoothctl info "$m")"
+  name="$(sed -n 's/^\s*Alias: //p' <<<"$info" | cut -c1-10 | esc)"
+  case "$(sed -n 's/^\s*Icon: //p' <<<"$info")" in
+    input-keyboard) g="󰌌";; input-mouse) g="󰍽";; audio-head*|audio-card) g="󰋋";; *) g="󰂯";;
+  esac
+  p="$(grep -oP 'Battery Percentage: 0x[0-9a-fA-F]+ \(\K[0-9]+' <<<"$info")"
+  if [ -n "$p" ]; then
+    c="#a6e3a1"; [ "$p" -le 50 ] && c="#f9e2af"; [ "$p" -le 20 ] && c="#f38ba8"
+    printf '%s %-10s <b>%4s</b>\n<span foreground="%s">%s</span>\n' "$g" "$name" "$p%" "$c" "$(bar "$p")"
+  else
+    printf '%s %-10s <span foreground="#6c7086">%4s</span>\n<span foreground="#45475a">%s</span>\n' "$g" "$name" "   —" "$(bar 0)"
+  fi
+done
