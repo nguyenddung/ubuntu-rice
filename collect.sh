@@ -40,10 +40,9 @@ while read -r p; do [ -n "$p" ] && [ "${p:0:1}" != "#" ] && copy "$p"; done <<'E
 .config/ibus-bamboo/ibus-bamboo.macro.text
 # hiệu ứng cửa sổ Burn My Windows
 .config/burn-my-windows/profiles
-# launcher đã chỉnh (VS Code/Claude chạy X11 cho ibus-bamboo, Teams chạy Wayland IME)
+# launcher đã chỉnh (VS Code/Claude chạy X11 cho ibus-bamboo)
 .local/share/applications/com.microsoft.VSCode.desktop
 .local/share/applications/com.anthropic.Claude.desktop
-.local/share/applications/teams-for-linux_teams-for-linux.desktop
 EOF
 
 # Bỏ các dòng riêng tư khỏi bản .bashrc trong repo. Mẫu cần bỏ nằm trong .private-strip.sed

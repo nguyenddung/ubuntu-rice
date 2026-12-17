@@ -26,7 +26,7 @@ Sau `restore.sh` cần **đăng xuất rồi đăng nhập lại**.
 ## Các tùy biến đáng chú ý
 
 - **Hiệu ứng cửa sổ** (Burn My Windows): TV Glitch màu xanh điện. Mở 510 ms, độ nhiễu 4; đóng 800 ms, độ nhiễu 6. Hai profile `0-tv-glitch-mo.conf` / `0-tv-glitch-dong.conf` (tên bắt đầu bằng `0-` để được ưu tiên hơn `rice-aura-glow.conf`). Thunderbird bản snap chạy Wayland không có hiệu ứng đóng, đó là giới hạn của app.
-- **VS Code, Claude chạy X11** (`--ozone-platform=x11` trong launcher) để ibus-bamboo gõ tiếng Việt ổn định. Teams chạy Wayland với `--enable-wayland-ime`.
+- **VS Code, Claude chạy X11** (`--ozone-platform=x11` trong launcher) để ibus-bamboo gõ tiếng Việt ổn định. Teams (snap) dùng launcher gốc: từ bản 2.35.1 snap tự chạy X11; ép thêm `--ozone-platform=wayland` sẽ làm cửa sổ không mở lại hay thu nhỏ được.
 - **Giờ kiểu châu Âu**: `LC_TIME=en_DK.UTF-8` trong `environment.d`.
 - `enable-animations` được bật lại khi restore (hiệu ứng cửa sổ cần nó).
 
