@@ -18,7 +18,20 @@ git clone https://github.com/nguyenddung/ubuntu-rice.git ~/code/ubuntu-rice
 cd ~/code/ubuntu-rice && ./restore.sh
 ```
 
-`restore.sh` sao lưu mọi tệp sắp bị ghi đè vào `~/.ubuntu-rice-backup-<thời gian>` và hỏi trước khi tải extension, font, icon. Xong thì **đăng xuất rồi đăng nhập lại**.
+Chạy được trên **máy Ubuntu 24.04 mới cài**. `restore.sh` làm lần lượt, hỏi trước từng bước:
+
+1. Cài ứng dụng: gói cơ bản, Papirus, font Inter, **ibus-bamboo** (PPA), **Chrome**, **VS Code**, **Claude desktop**, **Teams** và **Thunderbird** (snap). App nào có rồi thì bỏ qua.
+2. Chép cấu hình vào `$HOME`. `.bashrc`/`.profile` còn là bản mặc định thì thay luôn; nếu đã chỉnh riêng thì giữ, bản của repo để cạnh bên (`.bashrc.from-repo`).
+3. Tải 17 extension đúng phiên bản GNOME đang chạy.
+4. Nạp cài đặt GNOME, bật hoạt ảnh.
+5. Tải font Nerd, cài Starship.
+
+Mọi tệp sắp bị ghi đè được sao lưu vào `~/.ubuntu-rice-backup-<thời gian>`. Xong thì **đăng xuất rồi đăng nhập lại**.
+
+```bash
+./restore.sh -y        # đồng ý hết, không hỏi
+./restore.sh --config  # chỉ khôi phục cấu hình, không cài ứng dụng
+```
 
 Đổi gì trên máy thì cập nhật repo:
 
@@ -120,6 +133,7 @@ dconf/              cài đặt GNOME: extension, phím tắt, giao diện, bộ
 files/              bản sao đúng cấu trúc $HOME (đường dẫn nhà ghi là @HOME@)
 extensions/         danh sách extension, mã nguồn extension không có trên extensions.gnome.org
 fonts.txt           tên font (restore.sh tải lại)
+apt/                khóa công khai và nguồn apt của Claude desktop
 ```
 
 Không lưu trong repo: icon Papirus (cài bằng apt), font (~155 MB), mã nguồn extension có trên extensions.gnome.org, `monitors.xml`, khóa và token.

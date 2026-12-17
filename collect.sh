@@ -94,4 +94,8 @@ echo "== Font, icon (chỉ ghi tên, không chép vì quá nặng)"
 ls "$HOME/.local/share/fonts" > "$R/fonts.txt" 2>/dev/null || true
 echo "  fonts.txt: $(tr '\n' ' ' < "$R/fonts.txt")"
 
+echo "== Kho apt của Claude desktop (khóa công khai)"
+mkdir -p "$R/apt"
+cp /usr/share/keyrings/claude-desktop-archive-keyring.asc /etc/apt/sources.list.d/claude-desktop.list "$R/apt/" 2>/dev/null || echo "  bỏ qua (không có)"
+
 echo "Xong. Xem thay đổi: git -C \"$R\" status"
