@@ -1,0 +1,4 @@
+# Theme, con trỏ và extension của người khác: không tính vào thanh ngôn ngữ của GitHub
+files/.themes/** linguist-vendored
+files/.local/share/icons/** linguist-vendored
+extensions/local/** linguist-vendored
