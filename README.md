@@ -44,11 +44,7 @@ Mọi tệp sắp bị ghi đè được sao lưu vào `~/.ubuntu-rice-backup-<t
 | | |
 |---|---|
 | Hệ điều hành | Ubuntu 24.04.5 LTS, kernel 7.0 |
-| Desktop | GNOME Shell 46, Wayland |
-| Máy | HP ProBook 440 G11, Intel Core Ultra 7 155H (22 luồng), 16 GB RAM |
-| Đồ họa | Intel Graphics (Meteor Lake) |
-| Màn hình | 2560×1440 (chính) + 1920×1200 (laptop) |
-| Shell | Bash + Starship |
+
 
 ## Giao diện
 
